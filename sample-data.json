@@ -1,0 +1,8 @@
+{
+  "settings": {"startingBalance":"700.00", "startDate":"2026-11-01"},
+  "transactions": [
+    {"description":"Rent", "scheduledDate":"2026-11-01", "amount":"1000.00", "type":"expense"},
+    {"description":"Paycheck", "scheduledDate":"2026-11-03", "amount":"1500.00", "type":"income"}
+  ],
+  "expected": {"firstNegativeDate":"2026-11-01", "lowestBalanceCents":-30000, "additionalFundsNeededCents":30000, "endingBalanceCents":120000}
+}
